@@ -12,3 +12,10 @@ Goal: Show disruptions notices from fsdata
 
 ## Viewer
 Iframe?
+
+## Misc
+### sonos
+What is played on the office sonos
+
+### Pierre
+Can we connect Pierre to internet - he wants to become an IoT (:
