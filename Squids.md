@@ -11,6 +11,8 @@ Goal: Show disruptions notices from fsdata
 - [x] Reload feed every 30 minute
 - [x] Red border when current disruptions available
 
+- [ ] Reload in... label
+
 ## Viewer
 Iframe?
 
