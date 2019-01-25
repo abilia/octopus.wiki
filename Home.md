@@ -8,5 +8,6 @@ This is a crazy friday project to create a dashboard for statistics and other ni
 - [x] Set up a URL to serve the site from
 - [x] Deploy the basic site
 
-- [ ] Find data for first [squid](https://github.com/abilia/octopus/wiki/Squids)
+- [x] Find data for first [squid](https://github.com/abilia/octopus/wiki/Squids)
 - [ ] Basic layout for dashboard
+- [ ] Dashboard and squid communication (title, height, width)
