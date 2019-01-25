@@ -12,6 +12,7 @@ Goal: Show disruptions notices from fsdata
 - [x] Red border when current disruptions available
 
 - [ ] Reload in... label
+- [ ] Settings for max disruptions
 
 ## Viewer
 Iframe?
