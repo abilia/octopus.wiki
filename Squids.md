@@ -1,4 +1,6 @@
 ## RssFeed
+- [ ] Create common of RssFeed squid to be used by child squids
+
 ### fsdata
 
 Feed: https://status.fsdata.se/feed/
@@ -13,6 +15,9 @@ Goal: Show disruptions notices from fsdata
 
 - [ ] Reload in... label
 - [ ] Settings for max disruptions
+
+### Bible word of today
+Feed: http://www.bibeln.se/rss/dagens-bibelord.xml
 
 ## Viewer
 Iframe?
