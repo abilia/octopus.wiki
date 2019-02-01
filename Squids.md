@@ -19,6 +19,13 @@ Goal: Show disruptions notices from fsdata
 ### Bible word of today
 Feed: http://www.bibeln.se/rss/dagens-bibelord.xml
 
+## Cert check
+Check validation date of myabilia.com cert
+
+## buildserver
+### Check diskspace
+### Jenkinsjobs
+
 ## Viewer
 Iframe?
 
