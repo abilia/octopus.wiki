@@ -15,6 +15,7 @@ Goal: Show disruptions notices from fsdata
 
 - [ ] Reload in... label
 - [ ] Settings for max disruptions
+- [ ] Set danger mode when current disruptions available
 
 ### Bible word of today
 Feed: http://www.bibeln.se/rss/dagens-bibelord.xml
@@ -22,9 +23,20 @@ Feed: http://www.bibeln.se/rss/dagens-bibelord.xml
 ## Cert check
 Check validation date of myabilia.com cert
 
+- [x] Setup server to run open_ssl comman (shell2http)
+- [x] Configure nginx to act as proxy for shell2http
+
+- [ ] Set danger mode 3 days before expiration date
+
 ## buildserver
 ### Check diskspace
 ### Jenkinsjobs
+
+## Monitoring
+### Google Analytics
+### New Relic
+### Papertrail
+### Teams
 
 ## Viewer
 Iframe?
