@@ -20,6 +20,14 @@ Goal: Show disruptions notices from fsdata
 ### Bible word of today
 Feed: http://www.bibeln.se/rss/dagens-bibelord.xml
 
+### Advent of code 2019
+Feed: https://adventofcode.com/2019/leaderboard/private/view/629785.json
+
+- [ ] Session cookie
+
+### Placeholder JSON API
+Feed: https://jsonplaceholder.typicode.com/
+
 ## Cert check
 Check validation date of myabilia.com cert
 
