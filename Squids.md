@@ -13,17 +13,20 @@ Goal: Show disruptions notices from fsdata
 - [x] Reload feed every 30 minute
 - [x] Red border when current disruptions available
 
+- [ ] SSL certificate errors
+
 - [ ] Reload in... label
 - [ ] Settings for max disruptions
 - [ ] Set danger mode when current disruptions available
 
 ### Bible word of today
-Feed: http://www.bibeln.se/rss/dagens-bibelord.xml
+Feed: https://old.bibeln.se/rss/dagens-bibelord.xml
 
 ### Advent of code 2019
 Feed: https://adventofcode.com/2019/leaderboard/private/view/629785.json
 
-- [ ] Session cookie
+- [ ] Log in (to which account?)
+- [ ] Add session cookie (cors does not allow cookies)
 
 ### Placeholder JSON API
 Feed: https://jsonplaceholder.typicode.com/
