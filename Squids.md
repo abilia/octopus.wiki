@@ -13,7 +13,7 @@ Goal: Show disruptions notices from fsdata
 - [x] Reload feed every 30 minute
 - [x] Red border when current disruptions available
 
-- [ ] SSL certificate errors
+- [ ] SSL certificate error on fsdata/feed (they can be attacked https://weakdh.org/)
 
 - [ ] Reload in... label
 - [ ] Settings for max disruptions
